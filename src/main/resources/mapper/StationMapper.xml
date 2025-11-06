@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hhqq.ats.mapper.fastEntry.StationMapper">
+
+    <select id="selectList" resultType="com.hhqq.ats.entity.fastEnter.Station">
+        select * from station
+    </select>
+    
+</mapper>

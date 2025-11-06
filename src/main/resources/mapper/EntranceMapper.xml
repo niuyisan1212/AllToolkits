@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hhqq.ats.mapper.fastEntry.EntranceMapper">
+
+    <select id="selectList" parameterType="string" resultType="com.hhqq.ats.entity.fastEnter.Entrance">
+        select * from entrance where station_id = #{stationId}
+    </select>
+    
+</mapper>

@@ -1,0 +1,19 @@
+spring:
+  application:
+    name:AllTools
+  datasource:
+    url: jdbc:mysql://47.109.73.102:3306/ats?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8
+    username: root
+    password: SHandNHQ1999
+    driver-class-name: com.mysql.cj.jdbc.Driver
+mybatis:
+  typeAliasesPackage: com.hhqq.**.entity
+  mapper-locations: classpath*:mapper/**/*.xml
+  configLocation: classpath:mybatis/mybatis-config.xml
+#http:
+#  port: 8080
+server:
+  ssl:
+    key-store: classpath:hhqq.homes.pfx
+    key-store-password: 3hj22cl9
+    keyStoreType: PKCS12
